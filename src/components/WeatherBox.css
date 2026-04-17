@@ -1,0 +1,65 @@
+.weather-box-list {
+  width: 100%;
+  max-width: 1000px;
+  margin: 30px auto;
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.weather-box-list > li {
+  list-style: none;
+}
+
+.weather-box {
+  width: 160px;
+  min-height: 180px;
+
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+
+  padding: 15px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  transition: all 0.3s ease;
+}
+
+.weather-box:hover {
+  transform: translateY(-8px) scale(1.05);
+  background: rgba(255,255,255,0.3);
+}
+
+.weather-box img {
+  width: 70px;
+}
+
+.weather-box h1 {
+  color: #000;
+  font-size: 16px;
+}
+
+.temp {
+  color: #111;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .weather-box {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .weather-box {
+    width: 90%;
+  }
+}
